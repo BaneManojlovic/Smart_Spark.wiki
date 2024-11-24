@@ -12,5 +12,9 @@ To be written by my own words ...
 
 To be written by my own words ...
 
+**Singleton**
+
+To be written by my own words ...
+
 
 ***
