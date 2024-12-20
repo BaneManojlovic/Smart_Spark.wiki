@@ -1,0 +1,1 @@
+# Main business idea for the app
