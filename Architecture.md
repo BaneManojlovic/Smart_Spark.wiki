@@ -4,15 +4,15 @@ The iOS mobile team at BitNoviSad, write this app in Swift programming language 
 ***
 These are the main components used in this app architecture
 
-**MVVM**
+# MVVM
 
 To be written by my own words ...
 
-**Coordinator**
+# Coordinator
 
 To be written by my own words ...
 
-**Singleton**
+# Singleton
 
 To be written by my own words ...
 
